@@ -1,0 +1,32 @@
+{
+  "1": {
+    "Id": 1,
+    "Name": "Laptop",
+    "Description": "Apple MacBook Pro 14",
+    "Price": 34499.00
+  },
+  "2": {
+    "Id": 2,
+    "Name": "Smart Phone",
+    "Description": "Apple iPhone 16 Pro 1TB",
+    "Price": 28599.00
+  },
+  "3": {
+    "Id": 3,
+    "Name": "Smart Watch",
+    "Description": "Apple Watch Ultra 2",
+    "Price": 16999.00
+  },
+  "4": {
+    "Id": 4,
+    "Name": "Headphones",
+    "Description": "Apple AirPods Max",
+    "Price": 12799.00
+  },
+  "5": {
+    "Id": 5,
+    "Name": "Smart Pad",
+    "Description": "Apple iPad Pro M4",
+    "Price": 19999.00
+  }
+}

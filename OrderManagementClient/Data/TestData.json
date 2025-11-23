@@ -1,0 +1,83 @@
+{
+  "baseUrl": "http://localhost:5207",
+  "testScenario": [
+    {
+      "name": "Create Test Articles",
+      "actions": [
+        {
+          "type": "CreateArticle",
+          "data": {
+            "name": "USB Cable",
+            "description": "USB-C to USB-A cable",
+            "price": 15.99
+          }
+        },
+        {
+          "type": "CreateArticle",
+          "data": {
+            "name": "Webcam",
+            "description": "1080p HD webcam",
+            "price": 89.99
+          }
+        }
+      ]
+    },
+    {
+      "name": "Test CRUD Operations",
+      "actions": [
+        {
+          "type": "GetAllArticles"
+        },
+        {
+          "type": "GetArticleById"
+        },
+        {
+          "type": "UpdateArticle",
+          "data": {
+            "name": "Gaming Laptop",
+            "description": "Updated high-performance gaming laptop",
+            "price": 1500.00
+          }
+        },
+        {
+          "type": "DeleteArticle"
+        }
+      ]
+    },
+    {
+      "name": "Create and Checkout Order",
+      "actions": [
+        {
+          "type": "CreateOrder",
+          "data": {
+            "orderItems": [
+              {
+                "articleId": 1,
+                "quantity": 1
+              },
+              {
+                "articleId": 2,
+                "quantity": 2
+              },
+              {
+                "articleId": 3,
+                "quantity": 1
+              },
+              {
+                "articleId": 4,
+                "quantity": 1
+              },
+              {
+                "articleId": 5,
+                "quantity": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "CheckoutOrder"
+        }
+      ]
+    }
+  ]
+}
